@@ -120,7 +120,7 @@ O script usa caminhos relativos (`../data`, `../outputs`), então precisa ser ex
 <details>
 <summary><b>📁 Estrutura do repositório</b></summary>
 
-    unsupervised-learning-clustering/
+    unsupervised-learning-biodiesel-clustering/
     ├── data/
     │   └── biodiesel-materia-prima.csv
     ├── src/
